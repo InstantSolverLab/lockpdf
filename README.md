@@ -2,7 +2,7 @@
 
 Lock a PDF so it can't be edited, and certify it so any later change is detected. **One HTML file, fully offline, nothing uploaded.**
 
-Download `dist/pdf-lock.html`, double-click it, drop in a PDF, and get back a locked copy. It needs no install, no server and no internet connection.
+Download `index.html`, double-click it, drop in a PDF, and get back a locked copy. It needs no install, no server and no internet connection.
 
 ## What it does
 
